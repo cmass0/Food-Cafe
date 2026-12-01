@@ -215,7 +215,7 @@ function ComboPreviewPanel({ combo }: { combo: Combos | null }) {
         <h2 className="mt-1.5 line-clamp-2 text-xl font-bold leading-snug tracking-tight text-zinc-900">
           {combo.title}
         </h2>
-        <p className="mt-1.5 text-xs text-zinc-400">
+        <p className="mt-1.5 text-xs text-zinc-500">
           <span className="font-medium text-zinc-600">{writerName}</span>
           <span aria-hidden="true"> · </span>
           {formatAge(combo.createdAt)}
@@ -248,7 +248,7 @@ function ComboPreviewPanel({ combo }: { combo: Combos | null }) {
 
         <section className="mt-5 min-h-0 border-t border-zinc-100 pt-4">
           <h3 className="text-sm font-semibold text-zinc-900">
-            구성 <span className="ml-0.5 text-zinc-400">{activeItems.length}</span>
+            구성 <span className="ml-0.5 text-zinc-500">{activeItems.length}</span>
           </h3>
           {activeItems.length ? (
             <ol className="mt-3 max-h-[208px] space-y-3 overflow-y-auto overscroll-contain pr-1">
@@ -512,7 +512,7 @@ function CombosPageInner() {
                   <TabsTrigger
                     key={option.value}
                     value={option.value}
-                    className="h-8 rounded-full px-4 text-sm font-semibold text-zinc-500 hover:text-zinc-800 data-[state=active]:bg-white data-[state=active]:text-zinc-900 data-[state=active]:shadow-sm"
+                    className="h-8 rounded-full px-4 text-sm font-semibold text-zinc-600 hover:text-zinc-800 data-[state=active]:bg-white data-[state=active]:text-zinc-900 data-[state=active]:shadow-sm"
                   >
                     {option.label}
                   </TabsTrigger>
@@ -548,7 +548,8 @@ function CombosPageInner() {
               value={searchText}
               onChange={(event) => setSearchText(event.target.value)}
               placeholder="조합 검색..."
-              className="h-full min-w-0 flex-1 rounded-none border-0 bg-transparent px-4 text-sm shadow-none outline-none placeholder:text-zinc-400 focus-visible:ring-0"
+              aria-label="조합 검색어"
+              className="h-full min-w-0 flex-1 rounded-none border-0 bg-transparent px-4 text-sm shadow-none outline-none placeholder:text-zinc-500 focus-visible:ring-0"
             />
             <Button
               type="submit"
