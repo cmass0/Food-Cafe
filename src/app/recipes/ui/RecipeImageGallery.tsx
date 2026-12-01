@@ -115,7 +115,7 @@ export default function RecipeImageGallery({ images, title }: RecipeImageGallery
                   className="object-cover"
                 />
                 {index === 0 ? (
-                  <span className="absolute left-1.5 top-1.5 rounded bg-white/90 px-1.5 py-0.5 text-[10px] font-bold text-zinc-700">
+                  <span className="absolute left-1.5 top-1.5 rounded bg-white/90 px-1.5 py-0.5 text-xs font-bold text-zinc-700">
                     대표
                   </span>
                 ) : null}

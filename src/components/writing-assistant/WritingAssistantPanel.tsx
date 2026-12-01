@@ -278,7 +278,7 @@ export function WritingAssistantPanel({
               <FileText className="size-4" aria-hidden="true" />
               폼에 반영하기
             </Button>
-            <p className="text-center text-[11px] leading-4 text-muted-foreground">
+            <p className="text-center text-xs leading-4 text-muted-foreground">
               AI 제안은 저장 전에 꼭 확인해 주세요. 대표 이미지는 직접 등록해 주세요.
             </p>
           </>

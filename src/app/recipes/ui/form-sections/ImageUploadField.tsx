@@ -46,7 +46,7 @@ export function ImageUploadField({
                     className="h-full w-full object-cover"
                   />
                   {index === 0 ? (
-                    <span className="absolute left-2 top-2 rounded-md bg-green-600 px-1.5 py-0.5 text-[11px] font-semibold text-white">
+                    <span className="absolute left-2 top-2 rounded-md bg-green-600 px-1.5 py-0.5 text-xs font-semibold text-white">
                       대표
                     </span>
                   ) : null}

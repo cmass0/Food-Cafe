@@ -178,7 +178,7 @@ export default async function ProfilePage(props: {
           <TabsList className="flex w-fit gap-2 border-0 bg-transparent p-0 shadow-none">
             <TabsTrigger
               value="recipe"
-              className="relative -mb-px rounded-t-md rounded-b-none border border-amber-200 bg-amber-100/70 px-4 py-2 text-xs text-slate-600 transition data-[state=active]:border-b-amber-50 data-[state=active]:bg-amber-50 data-[state=active]:text-[18px] data-[state=active]:font-semibold data-[state=active]:text-slate-900 data-[state=active]:shadow-none data-[state=inactive]:border-b-transparent data-[state=inactive]:opacity-40"
+              className="relative -mb-px rounded-t-md rounded-b-none border border-amber-200 bg-amber-100/70 px-4 py-2 text-xs text-zinc-600 transition data-[state=active]:border-b-amber-50 data-[state=active]:bg-amber-50 data-[state=active]:text-[18px] data-[state=active]:font-semibold data-[state=active]:text-zinc-900 data-[state=active]:shadow-none data-[state=inactive]:border-b-transparent data-[state=inactive]:opacity-40"
               asChild
             >
               <Link href={buildSectionHref("recipe")}>레시피</Link>
@@ -186,7 +186,7 @@ export default async function ProfilePage(props: {
 
             <TabsTrigger
               value="combo"
-              className="relative -mb-px rounded-t-md rounded-b-none border border-amber-200 bg-amber-100/70 px-4 py-2 text-xs text-slate-600 transition data-[state=active]:border-b-amber-50 data-[state=active]:bg-amber-50 data-[state=active]:text-[18px] data-[state=active]:font-semibold data-[state=active]:text-slate-900 data-[state=active]:shadow-none data-[state=inactive]:border-b-transparent data-[state=inactive]:opacity-40"
+              className="relative -mb-px rounded-t-md rounded-b-none border border-amber-200 bg-amber-100/70 px-4 py-2 text-xs text-zinc-600 transition data-[state=active]:border-b-amber-50 data-[state=active]:bg-amber-50 data-[state=active]:text-[18px] data-[state=active]:font-semibold data-[state=active]:text-zinc-900 data-[state=active]:shadow-none data-[state=inactive]:border-b-transparent data-[state=inactive]:opacity-40"
               asChild
             >
               <Link href={buildSectionHref("combo")}>레시피 조합</Link>

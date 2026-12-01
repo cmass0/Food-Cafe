@@ -92,12 +92,12 @@ export default function RecipesToolbar({
           </p>
         ) : null}
         <Tabs value={sort} onValueChange={handleSortChange}>
-          <TabsList className="h-10 rounded-full bg-zinc-100 p-1">
+          <TabsList className="h-12 rounded-full sm:h-10 bg-zinc-100 p-1">
             {SORT_OPTIONS.map(({ key, title }) => (
               <TabsTrigger
                 key={key}
                 value={key}
-                className="h-8 rounded-full px-4 text-sm font-semibold text-zinc-600 hover:text-zinc-800 data-[state=active]:bg-white data-[state=active]:text-zinc-900 data-[state=active]:shadow-sm"
+                className="h-10 rounded-full px-4 text-sm font-semibold sm:h-8 text-zinc-600 hover:text-zinc-800 data-[state=active]:bg-white data-[state=active]:text-zinc-900 data-[state=active]:shadow-sm"
               >
                 {title}
               </TabsTrigger>
@@ -141,7 +141,7 @@ export default function RecipesToolbar({
           variant="ghost"
           size="icon"
           aria-label="검색"
-          className="mr-1 h-9 w-9 shrink-0 rounded-full text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900"
+          className="mr-1 h-10 w-10 shrink-0 sm:h-9 sm:w-9 rounded-full text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900"
         >
           <Search className="h-[18px] w-[18px]" />
         </Button>
