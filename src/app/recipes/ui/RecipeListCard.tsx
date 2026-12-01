@@ -52,7 +52,7 @@ export default function RecipeListCard({ recipe, preload = false }: RecipeListCa
         href={`/recipes/${recipe.id}`}
         prefetch={false}
         aria-label={`${recipe.title} 상세 보기`}
-        className="relative block aspect-[4/3] overflow-hidden rounded-lg bg-[#f3efe8] outline-none focus-visible:ring-2 focus-visible:ring-[#34783f] focus-visible:ring-offset-2"
+        className="relative block aspect-[4/3] overflow-hidden rounded-lg bg-[#f3efe8] outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
       >
         {recipe.image ? (
           <Image
@@ -74,7 +74,7 @@ export default function RecipeListCard({ recipe, preload = false }: RecipeListCa
             badge ? (
               <Link
                 href={badge.href}
-                className="font-semibold text-[#34783f] underline-offset-2 hover:underline"
+                className="font-semibold text-primary underline-offset-2 hover:underline"
               >
                 {badge.label}
               </Link>
@@ -84,7 +84,7 @@ export default function RecipeListCard({ recipe, preload = false }: RecipeListCa
           difficulty={recipe.difficulty}
         />
         <Link href={`/recipes/${recipe.id}`} prefetch={false}>
-          <h2 className="mt-1 line-clamp-1 text-[15px] font-semibold tracking-tight text-zinc-900 transition-colors group-hover:text-[#34783f] sm:text-base">
+          <h2 className="mt-1 line-clamp-1 text-[15px] font-semibold tracking-tight text-zinc-900 transition-colors group-hover:text-primary sm:text-base">
             {recipe.title}
           </h2>
         </Link>

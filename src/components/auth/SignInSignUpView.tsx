@@ -152,11 +152,11 @@ export default function SignInSignUpView({
           <ScrollArea type="always" className="h-full">
             <div className="p-6">
               <CardHeader className="items-center space-y-3">
-                <CardTitle className="text-3xl font-semibold text-green-600">Food Cafe</CardTitle>
+                <CardTitle className="text-3xl font-semibold text-primary">Food Cafe</CardTitle>
               </CardHeader>
 
               {signUpMessage ? (
-                <div className="mx-6 -mt-2 mb-4 rounded-md bg-green-50 px-3 py-2 text-sm text-green-700">
+                <div className="mx-6 -mt-2 mb-4 rounded-md bg-green-50 px-3 py-2 text-sm text-primary">
                   {signUpMessage}
                 </div>
               ) : null}
@@ -164,7 +164,7 @@ export default function SignInSignUpView({
               {notice === "password-reset" ? (
                 <div
                   role="status"
-                  className="mx-6 -mt-2 mb-4 rounded-md bg-green-50 px-3 py-2 text-sm text-green-700"
+                  className="mx-6 -mt-2 mb-4 rounded-md bg-green-50 px-3 py-2 text-sm text-primary"
                 >
                   비밀번호가 변경되었습니다. 새 비밀번호로 로그인해 주세요.
                 </div>
@@ -296,9 +296,7 @@ export default function SignInSignUpView({
                     {signUpError ? (
                       <p className="text-sm font-medium text-destructive">{signUpError}</p>
                     ) : null}
-                    {signUpMessage ? (
-                      <p className="text-sm text-green-600">{signUpMessage}</p>
-                    ) : null}
+                    {signUpMessage ? <p className="text-sm text-primary">{signUpMessage}</p> : null}
                     <Button className="w-full" type="submit" disabled={isSigningUp}>
                       {isSigningUp ? "가입 중..." : "회원가입"}
                     </Button>

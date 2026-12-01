@@ -97,8 +97,8 @@ function NavbarInner() {
                   key={item.href}
                   href={item.href}
                   className={cn(
-                    "transition hover:text-[#34783f]",
-                    active ? "text-[#34783f]" : "text-zinc-700"
+                    "transition hover:text-primary",
+                    active ? "text-primary" : "text-zinc-700"
                   )}
                   aria-current={active ? "page" : undefined}
                 >
@@ -151,7 +151,7 @@ function NavbarInner() {
           ) : (
             <Button
               onClick={handleOpenAuth}
-              className="h-10 rounded-lg bg-[#34783f] px-6 text-sm font-bold text-white hover:bg-[#2f6f39]"
+              className="h-10 rounded-lg bg-primary px-6 text-sm font-bold text-white hover:bg-primary-hover"
             >
               로그인
             </Button>
@@ -210,7 +210,7 @@ function NavbarInner() {
                         href={item.href}
                         className={cn(
                           "rounded-lg px-3 py-2 text-sm font-bold",
-                          isActivePath(item.href) ? "bg-emerald-50 text-[#34783f]" : "text-zinc-700"
+                          isActivePath(item.href) ? "bg-emerald-50 text-primary" : "text-zinc-700"
                         )}
                       >
                         {item.label}
@@ -219,13 +219,13 @@ function NavbarInner() {
                   ))}
                 </nav>
                 {user ? (
-                  <div className="rounded-lg bg-emerald-50 p-3 text-sm font-bold text-[#34783f]">
+                  <div className="rounded-lg bg-emerald-50 p-3 text-sm font-bold text-primary">
                     {name}
                   </div>
                 ) : (
                   <Button
                     onClick={handleOpenAuth}
-                    className="w-full rounded-lg bg-[#34783f] text-white hover:bg-[#2f6f39]"
+                    className="w-full rounded-lg bg-primary text-white hover:bg-primary-hover"
                   >
                     <LogIn className="mr-2 h-4 w-4" />
                     로그인

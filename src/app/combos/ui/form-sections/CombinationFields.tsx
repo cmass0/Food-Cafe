@@ -39,7 +39,7 @@ const ITEM_KINDS = {
     label: "사이트 레시피",
     description: "FoodCafe에 올라온 레시피를 ID나 주소로 불러와요",
     icon: ChefHat,
-    badge: "bg-green-50 text-green-700 dark:bg-green-950 dark:text-green-400",
+    badge: "bg-green-50 text-primary dark:bg-green-950 dark:text-green-400",
   },
   product: {
     label: "상품",
@@ -428,7 +428,7 @@ export default function CombinationFields({ itemsArray, form }: CombinationField
                                   레시피를 불러오는 중이에요
                                 </p>
                               ) : card && !form.getFieldState(`items.${index}.recipeid`).error ? (
-                                <p className="flex items-center gap-1.5 text-xs font-medium text-green-700 dark:text-green-400">
+                                <p className="flex items-center gap-1.5 text-xs font-medium text-primary dark:text-green-400">
                                   <CheckCircle2 className="size-3.5" aria-hidden="true" />
                                   &lsquo;{card.title}&rsquo; 레시피를 불러왔어요
                                 </p>

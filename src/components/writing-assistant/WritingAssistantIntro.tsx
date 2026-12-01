@@ -18,7 +18,7 @@ export function WritingAssistantIntro({ kind, pending, onUseExample }: WritingAs
   return (
     <div className="space-y-5">
       <div>
-        <p className="flex items-center gap-1.5 text-xs font-semibold text-green-700 dark:text-green-400">
+        <p className="flex items-center gap-1.5 text-xs font-semibold text-primary dark:text-green-400">
           <ChefHat className="size-4" aria-hidden="true" />
           {copy.label} 작성
         </p>
@@ -40,7 +40,7 @@ export function WritingAssistantIntro({ kind, pending, onUseExample }: WritingAs
       <ol className="space-y-3.5 rounded-xl bg-muted/50 p-4">
         {STEPS.map((step, index) => (
           <li key={step.title} className="flex gap-3">
-            <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-background text-xs font-semibold text-green-700 ring-1 ring-border dark:text-green-400">
+            <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-background text-xs font-semibold text-primary ring-1 ring-border dark:text-green-400">
               {index + 1}
             </span>
             <div className="min-w-0 pt-0.5">
@@ -58,12 +58,12 @@ export function WritingAssistantIntro({ kind, pending, onUseExample }: WritingAs
         disabled={pending}
         className="group h-auto w-full flex-col items-start gap-2 whitespace-normal rounded-xl border-dashed p-4 text-left font-normal hover:border-green-300 hover:bg-green-50/50 dark:hover:border-green-800 dark:hover:bg-green-950/30"
       >
-        <span className="flex items-center gap-1.5 text-xs font-semibold text-green-700 dark:text-green-400">
+        <span className="flex items-center gap-1.5 text-xs font-semibold text-primary dark:text-green-400">
           <Lightbulb className="size-3.5" aria-hidden="true" />
           이렇게 시작해 보세요
         </span>
         <span className="text-sm leading-6">{copy.example}</span>
-        <span className="flex items-center gap-1 text-xs text-muted-foreground group-hover:text-green-700 dark:group-hover:text-green-400">
+        <span className="flex items-center gap-1 text-xs text-muted-foreground group-hover:text-primary dark:group-hover:text-green-400">
           예시 넣기 <ArrowRight className="size-3" aria-hidden="true" />
         </span>
       </Button>

@@ -47,7 +47,7 @@ export default function SearchControls({ initialSort, initialView }: SearchContr
         id="search-sort"
         value={currentSort}
         onChange={(event) => updateParam("sort", event.target.value as SearchSort)}
-        className="h-11 rounded-lg border border-zinc-200 bg-white px-4 pr-10 text-sm font-bold text-zinc-900 shadow-sm outline-none transition focus:border-[#15933d] focus:ring-2 focus:ring-emerald-100"
+        className="h-11 rounded-lg border border-zinc-200 bg-white px-4 pr-10 text-sm font-bold text-zinc-900 shadow-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-emerald-100"
       >
         {SEARCH_SORT_OPTIONS.map((option) => (
           <option key={option.value} value={option.value}>
@@ -64,7 +64,7 @@ export default function SearchControls({ initialSort, initialView }: SearchContr
           onClick={() => updateParam("view", "grid")}
           className={cn(
             "grid h-11 w-11 place-items-center rounded-md text-zinc-500 transition",
-            currentView === "grid" ? "bg-white text-[#15933d] shadow-sm" : "hover:text-zinc-900"
+            currentView === "grid" ? "bg-white text-primary shadow-sm" : "hover:text-zinc-900"
           )}
         >
           <Grid3X3 className="h-5 w-5" />
@@ -76,7 +76,7 @@ export default function SearchControls({ initialSort, initialView }: SearchContr
           onClick={() => updateParam("view", "list")}
           className={cn(
             "grid h-11 w-11 place-items-center rounded-md text-zinc-500 transition",
-            currentView === "list" ? "bg-white text-[#15933d] shadow-sm" : "hover:text-zinc-900"
+            currentView === "list" ? "bg-white text-primary shadow-sm" : "hover:text-zinc-900"
           )}
         >
           <List className="h-5 w-5" />

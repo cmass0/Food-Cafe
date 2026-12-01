@@ -46,7 +46,7 @@ export default function RecipeCategoryChips({
                 className={cn(
                   "relative inline-flex h-11 items-center text-sm whitespace-nowrap transition-colors after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:rounded-full",
                   active
-                    ? "font-semibold text-zinc-900 after:bg-[#34783f]"
+                    ? "font-semibold text-zinc-900 after:bg-primary"
                     : "font-medium text-zinc-500 hover:text-zinc-900"
                 )}
               >

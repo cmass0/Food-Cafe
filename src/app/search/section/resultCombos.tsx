@@ -155,16 +155,16 @@ export default function SearchResultCombos({
     <section>
       <header className="mb-5 flex items-center justify-between gap-4">
         <div className="flex items-center gap-3">
-          <span className="grid h-6 w-6 place-items-center rounded-md bg-emerald-50 text-[#34783f]">
+          <span className="grid h-6 w-6 place-items-center rounded-md bg-emerald-50 text-primary">
             <Puzzle className="h-4 w-4" />
           </span>
           <h2 className="text-xl font-black tracking-tight text-zinc-950">레시피 조합</h2>
-          <span className="text-base font-black text-[#34783f]">{formatCount(combos.total)}</span>
+          <span className="text-base font-black text-primary">{formatCount(combos.total)}</span>
         </div>
         <Link
           href={buildMoreHref(queryText)}
           prefetch={false}
-          className="text-sm font-bold text-zinc-500 transition hover:text-[#34783f]"
+          className="text-sm font-bold text-zinc-500 transition hover:text-primary"
         >
           더보기
         </Link>

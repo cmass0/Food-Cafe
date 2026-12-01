@@ -65,7 +65,7 @@ export function WritingDraftPreview({ response }: WritingDraftPreviewProps) {
               key={index}
               className="flex items-center gap-1 rounded-full border border-border px-2.5 py-1 text-xs font-medium"
             >
-              <Icon className="size-3.5 text-green-700 dark:text-green-400" aria-hidden="true" />
+              <Icon className="size-3.5 text-primary dark:text-green-400" aria-hidden="true" />
               {label}
             </li>
           ))}
@@ -99,7 +99,7 @@ export function WritingDraftPreview({ response }: WritingDraftPreviewProps) {
                 <span
                   className={
                     item.type === "recipe"
-                      ? "mt-0.5 shrink-0 rounded-md bg-green-50 px-1.5 py-0.5 text-[11px] font-semibold text-green-700 dark:bg-green-950 dark:text-green-400"
+                      ? "mt-0.5 shrink-0 rounded-md bg-green-50 px-1.5 py-0.5 text-[11px] font-semibold text-primary dark:bg-green-950 dark:text-green-400"
                       : "mt-0.5 shrink-0 rounded-md bg-muted px-1.5 py-0.5 text-[11px] font-semibold text-muted-foreground"
                   }
                 >
@@ -123,7 +123,7 @@ export function WritingDraftPreview({ response }: WritingDraftPreviewProps) {
         <ol className="space-y-3">
           {draft.steps.map((step, index) => (
             <li key={index} className="flex gap-3 text-sm leading-6">
-              <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-green-600 text-[11px] font-semibold text-white">
+              <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-primary text-[11px] font-semibold text-white">
                 {index + 1}
               </span>
               <p className="min-w-0">{step.description}</p>
@@ -147,7 +147,7 @@ export function WritingDraftPreview({ response }: WritingDraftPreviewProps) {
           className="flex gap-3 rounded-xl bg-muted/60 p-4 text-sm leading-6"
         >
           <Lightbulb
-            className="mt-0.5 size-4 shrink-0 text-green-700 dark:text-green-400"
+            className="mt-0.5 size-4 shrink-0 text-primary dark:text-green-400"
             aria-hidden="true"
           />
           <div className="min-w-0">
