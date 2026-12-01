@@ -204,45 +204,25 @@ export default function RecipeDetail({
           </h2>
 
           <ol className="mt-6 space-y-4">
-            {steps.map((step, index) => {
-              const stepImage = images.length > 0 ? images[index % images.length] : null;
-
-              return (
-                <li
-                  key={`${index}-${step.slice(0, 12)}`}
-                  className="grid gap-4 sm:grid-cols-[44px_1fr]"
-                >
-                  <div className="flex justify-center sm:block">
-                    <span className="grid h-9 w-9 place-items-center rounded-full bg-[#34783f] text-sm font-black text-white">
-                      {index + 1}
-                    </span>
-                  </div>
-                  <div className="grid gap-5 rounded-lg border border-zinc-200 bg-white p-3 shadow-sm sm:grid-cols-[190px_1fr] sm:items-center">
-                    <div className="relative aspect-[16/9] overflow-hidden rounded-md bg-emerald-50">
-                      {stepImage ? (
-                        <Image
-                          src={stepImage}
-                          alt={`Step ${index + 1}`}
-                          fill
-                          sizes={capImageDensity("190px")}
-                          className="object-cover"
-                        />
-                      ) : (
-                        <div className="flex h-full w-full items-center justify-center text-xs font-bold text-emerald-700">
-                          Step {index + 1}
-                        </div>
-                      )}
-                    </div>
-                    <div>
-                      <h3 className="font-black text-zinc-950">Step {index + 1}</h3>
-                      <p className="mt-2 whitespace-pre-line text-sm leading-7 text-zinc-600">
-                        {step}
-                      </p>
-                    </div>
-                  </div>
-                </li>
-              );
-            })}
+            {/* 단계에는 사진 데이터가 없다. 예전처럼 대표 사진을 돌려 쓰지 않고 글만 보여 준다. */}
+            {steps.map((step, index) => (
+              <li
+                key={`${index}-${step.slice(0, 12)}`}
+                className="grid grid-cols-[36px_1fr] gap-4 sm:grid-cols-[44px_1fr]"
+              >
+                <div>
+                  <span className="grid h-9 w-9 place-items-center rounded-full bg-[#34783f] text-sm font-black text-white">
+                    {index + 1}
+                  </span>
+                </div>
+                <div className="rounded-lg border border-zinc-200 bg-white p-4 shadow-sm">
+                  <h3 className="font-semibold text-zinc-950">{index + 1}단계</h3>
+                  <p className="mt-2 whitespace-pre-line text-base leading-7 text-zinc-700">
+                    {step}
+                  </p>
+                </div>
+              </li>
+            ))}
           </ol>
         </section>
       ) : null}
