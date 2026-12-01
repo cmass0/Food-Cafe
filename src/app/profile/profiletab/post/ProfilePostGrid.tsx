@@ -50,7 +50,7 @@ export default function ProfilePostGrid({ posts, view = "grid" }: Props) {
             <CardContent className={cn("p-5", isList && "sm:flex sm:items-center sm:gap-6")}>
               <div className="min-w-0 flex-1">
                 <div className="flex items-center justify-between gap-3">
-                  <Badge className={cn("rounded-full border-0 px-3 py-1 text-[11px] font-bold", category.className)}>
+                  <Badge className={cn("rounded-full border-0 px-3 py-1 text-xs font-bold", category.className)}>
                     {category.shortLabel}
                   </Badge>
                   <time className="shrink-0 text-xs text-zinc-500" dateTime={post.createdAt.toISOString()}>

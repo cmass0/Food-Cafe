@@ -58,7 +58,7 @@ export default function PostDetail({ post }: { post: Post }) {
         <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-zinc-500">
           <div className="inline-flex items-center gap-2">
             <Avatar className="h-7 w-7">
-              <AvatarFallback className="bg-emerald-100 text-[11px] font-bold text-[#16883d]">
+              <AvatarFallback className="bg-emerald-100 text-xs font-bold text-[#16883d]">
                 {initials(post.writerName)}
               </AvatarFallback>
             </Avatar>

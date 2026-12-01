@@ -42,7 +42,7 @@ export default async function ProfileRecipeTab({
     viewerId === undefined ? ((await supabase.auth.getUser()).data.user?.id ?? null) : viewerId;
   // 인증·404 판단은 선택적 콘텐츠 조회의 오류로 바꾸지 않는다.
   if (!viewerUid && type !== "written") {
-    return <div className="text-sm text-slate-600">로그인이 필요합니다.</div>;
+    return <div className="text-sm text-zinc-600">로그인이 필요합니다.</div>;
   }
 
   const currentPage = Math.max(1, Math.trunc(page));

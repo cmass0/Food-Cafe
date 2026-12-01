@@ -68,7 +68,7 @@ export function WritingAssistantIntro({ kind, pending, onUseExample }: WritingAs
         </span>
       </Button>
 
-      <p className="flex items-start gap-1.5 text-[11px] leading-4 text-muted-foreground">
+      <p className="flex items-start gap-1.5 text-xs leading-4 text-muted-foreground">
         <ShieldCheck className="size-3.5 shrink-0" aria-hidden="true" />
         메모·답변과 폼 내용을 AI에 전달해요. 이미지는 보내지 않아요.
       </p>
