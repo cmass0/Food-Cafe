@@ -1,4 +1,4 @@
-import { Wrench } from "lucide-react";
+import { ExternalLink, Wrench } from "lucide-react";
 
 type Props = {
   tools: string[] | null | undefined;
@@ -40,9 +40,12 @@ export default function RecipeToolsPanel({ tools }: Props) {
               href={buildCoupangSearchUrl(item)}
               target="_blank"
               rel="noopener noreferrer nofollow sponsored"
-              className="inline-flex shrink-0 rounded-full border border-emerald-200 bg-white px-3 py-1 text-xs font-bold text-emerald-700 transition hover:bg-emerald-50"
+              aria-label={`${item} 쿠팡에서 구매 (새 창)`}
+              title="쿠팡에서 검색 (새 창)"
+              className="inline-flex h-10 shrink-0 items-center gap-1 rounded-full px-3 text-xs font-semibold text-zinc-500 transition hover:bg-zinc-100 hover:text-zinc-900 sm:h-8"
             >
               구매
+              <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
             </a>
           </li>
         ))}
