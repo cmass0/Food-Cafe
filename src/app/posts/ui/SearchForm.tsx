@@ -99,7 +99,7 @@ export default function SearchForm<TField extends string>({
             value={searchText}
             placeholder={placeholder}
             className={cn(
-              "h-full w-full border-0 bg-transparent px-0 text-sm shadow-none outline-none placeholder:text-zinc-400 focus-visible:ring-0",
+              "h-full w-full border-0 bg-transparent px-0 text-sm shadow-none outline-none placeholder:text-zinc-500 focus-visible:ring-0",
               inputClassName
             )}
             onChange={(e) => setSearchText(e.target.value)}

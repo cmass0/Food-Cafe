@@ -53,7 +53,7 @@ export default function ProfilePostGrid({ posts, view = "grid" }: Props) {
                   <Badge className={cn("rounded-full border-0 px-3 py-1 text-[11px] font-bold", category.className)}>
                     {category.shortLabel}
                   </Badge>
-                  <time className="shrink-0 text-xs text-zinc-400" dateTime={post.createdAt.toISOString()}>
+                  <time className="shrink-0 text-xs text-zinc-500" dateTime={post.createdAt.toISOString()}>
                     {formatDate(post.createdAt)}
                   </time>
                 </div>

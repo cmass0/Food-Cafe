@@ -63,7 +63,7 @@ export default function FoodCardFooter({
   return (
     <div
       className={cn(
-        "flex flex-col items-start gap-1.5 border-t border-zinc-100 pt-2.5 text-[11px] text-zinc-400 sm:text-xs @min-[15.5rem]:flex-row @min-[15.5rem]:items-center @min-[15.5rem]:justify-between @min-[15.5rem]:gap-3",
+        "flex flex-col items-start gap-1.5 border-t border-zinc-100 pt-2.5 text-[11px] text-zinc-500 sm:text-xs @min-[15.5rem]:flex-row @min-[15.5rem]:items-center @min-[15.5rem]:justify-between @min-[15.5rem]:gap-3",
         className
       )}
     >

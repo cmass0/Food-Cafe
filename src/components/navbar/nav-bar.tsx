@@ -116,7 +116,7 @@ function NavbarInner() {
               onChange={(event) => setSearchText(event.target.value)}
               placeholder="레시피, 재료, 닉네임 검색..."
               aria-label="사이트 검색어"
-              className="h-10 rounded-full border-0 bg-zinc-100 pl-5 pr-11 text-sm shadow-none placeholder:text-zinc-400 focus-visible:ring-2 focus-visible:ring-[#438e4d]/40"
+              className="h-10 rounded-full border-0 bg-zinc-100 pl-5 pr-11 text-sm shadow-none placeholder:text-zinc-600 focus-visible:ring-2 focus-visible:ring-[#438e4d]/40"
             />
             <button
               type="submit"
@@ -247,7 +247,7 @@ function NavbarInner() {
               onChange={(event) => setSearchText(event.target.value)}
               placeholder="레시피, 재료, 닉네임 검색..."
               aria-label="사이트 검색어"
-              className="h-11 rounded-full border-0 bg-zinc-100 pl-5 pr-12 text-sm shadow-none placeholder:text-zinc-400 focus-visible:ring-2 focus-visible:ring-[#438e4d]/40"
+              className="h-11 rounded-full border-0 bg-zinc-100 pl-5 pr-12 text-sm shadow-none placeholder:text-zinc-600 focus-visible:ring-2 focus-visible:ring-[#438e4d]/40"
             />
             <button
               type="submit"

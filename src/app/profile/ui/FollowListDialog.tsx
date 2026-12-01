@@ -228,7 +228,7 @@ export default function FollowListDialog({ targetUserId, type, count }: Props) {
                 ) : hasMore ? (
                   <span className="sr-only">목록의 다음 페이지를 불러옵니다.</span>
                 ) : (
-                  <span className="text-xs text-zinc-400">모든 사용자를 불러왔습니다.</span>
+                  <span className="text-xs text-zinc-500">모든 사용자를 불러왔습니다.</span>
                 )}
               </div>
             </div>

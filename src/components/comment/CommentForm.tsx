@@ -18,6 +18,7 @@ export function CommentForm({ content, submitting, error, onChange, onSubmit }: 
   return (
     <div className="space-y-3">
       <Textarea
+        aria-label="댓글"
         placeholder="댓글을 입력해주세요."
         rows={4}
         maxLength={maxLength}

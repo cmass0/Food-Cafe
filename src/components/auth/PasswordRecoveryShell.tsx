@@ -39,7 +39,7 @@ export default function PasswordRecoveryShell({
                 "grid h-14 w-14 place-items-center rounded-full border bg-white shadow-sm",
                 step === "request"
                   ? "border-[#438e4d]/30 text-[#438e4d]"
-                  : "border-zinc-200 text-zinc-400"
+                  : "border-zinc-200 text-zinc-500"
               )}
             >
               <Mail className="h-6 w-6" />
@@ -50,7 +50,7 @@ export default function PasswordRecoveryShell({
                 "grid h-14 w-14 place-items-center rounded-full border bg-white shadow-sm",
                 step === "update"
                   ? "border-[#438e4d]/30 text-[#438e4d]"
-                  : "border-zinc-200 text-zinc-400"
+                  : "border-zinc-200 text-zinc-500"
               )}
             >
               <KeyRound className="h-6 w-6" />
@@ -73,7 +73,7 @@ export default function PasswordRecoveryShell({
           </Link>
         </section>
 
-        <p className="text-center text-xs text-zinc-400">
+        <p className="text-center text-xs text-zinc-500">
           {step === "request"
             ? "링크가 도착하지 않으면 스팸 메일함도 확인해 주세요."
             : "다른 서비스에서 사용하지 않는 안전한 비밀번호를 권장해요."}
