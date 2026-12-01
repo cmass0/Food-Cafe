@@ -79,7 +79,7 @@ function ItemNames({ items }: { items: ComboItem[] }) {
         <Fragment key={`${item.type}-${index}`}>
           {index > 0 ? (
             <>
-              <span className="mx-1 font-semibold text-[#34783f]" aria-hidden="true">
+              <span className="mx-1 font-semibold text-primary" aria-hidden="true">
                 +
               </span>
               <span className="sr-only">, </span>
@@ -117,13 +117,13 @@ function ComboGridCard({
         href={`/combos/${combo.id}`}
         prefetch={false}
         {...previewHandlers}
-        className="block rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-[#34783f] focus-visible:ring-offset-4"
+        className="block rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4"
       >
         <div
           className={cn(
             "relative aspect-[4/3] overflow-hidden rounded-lg bg-[#f3efe8] transition-shadow",
             // 미리보기는 넓은 화면에서만 카드 옆에 보이므로 선택 표시도 그때만 둔다.
-            isActive && "lg:ring-2 lg:ring-[#34783f] lg:ring-offset-2"
+            isActive && "lg:ring-2 lg:ring-primary lg:ring-offset-2"
           )}
         >
           {combo.image ? (
@@ -143,13 +143,13 @@ function ComboGridCard({
           <FoodCardFacts
             lead={
               items.length ? (
-                <span className="font-semibold text-[#34783f]">{items.length}가지 조합</span>
+                <span className="font-semibold text-primary">{items.length}가지 조합</span>
               ) : null
             }
             timeMinutes={combo.timeMinutes}
             difficulty={combo.difficulty}
           />
-          <h2 className="mt-1 line-clamp-1 text-[15px] font-semibold tracking-tight text-zinc-900 transition-colors group-hover:text-[#34783f] sm:text-base">
+          <h2 className="mt-1 line-clamp-1 text-[15px] font-semibold tracking-tight text-zinc-900 transition-colors group-hover:text-primary sm:text-base">
             {combo.title}
           </h2>
           <p className="mt-0.5 line-clamp-1 text-xs leading-5 text-zinc-500 sm:text-sm sm:leading-6">
@@ -206,7 +206,7 @@ function ComboPreviewPanel({ combo }: { combo: Combos | null }) {
         <FoodCardFacts
           lead={
             activeItems.length ? (
-              <span className="font-semibold text-[#34783f]">{activeItems.length}가지 조합</span>
+              <span className="font-semibold text-primary">{activeItems.length}가지 조합</span>
             ) : null
           }
           timeMinutes={combo.timeMinutes}
@@ -238,7 +238,7 @@ function ComboPreviewPanel({ combo }: { combo: Combos | null }) {
             <li key={tag}>
               <Link
                 href={`/combos?search=${encodeURIComponent(tag)}&searchField=tag_title`}
-                className="inline-block rounded-md bg-zinc-100 px-2 py-1 text-xs font-medium text-zinc-600 transition-colors hover:bg-[#34783f]/10 hover:text-[#34783f]"
+                className="inline-block rounded-md bg-zinc-100 px-2 py-1 text-xs font-medium text-zinc-600 transition-colors hover:bg-primary/10 hover:text-primary"
               >
                 #{tag}
               </Link>
@@ -284,7 +284,7 @@ function ComboPreviewPanel({ combo }: { combo: Combos | null }) {
                     {/* 항목 사이를 + 로 이어 "합쳐서 한 끼"라는 조합의 뜻을 보여준다. */}
                     {index > 0 ? (
                       <span
-                        className="absolute -top-[15px] left-[16px] z-10 grid h-5 w-5 place-items-center rounded-full bg-white text-[#34783f] ring-1 ring-zinc-200"
+                        className="absolute -top-[15px] left-[16px] z-10 grid h-5 w-5 place-items-center rounded-full bg-white text-primary ring-1 ring-zinc-200"
                         aria-hidden="true"
                       >
                         <Plus className="h-3 w-3" strokeWidth={2.5} />
@@ -310,7 +310,7 @@ function ComboPreviewPanel({ combo }: { combo: Combos | null }) {
 
         <Button
           asChild
-          className="mt-5 h-11 w-full rounded-lg bg-[#34783f] font-semibold text-white hover:bg-[#2f6f39]"
+          className="mt-5 h-11 w-full rounded-lg bg-primary font-semibold text-white hover:bg-primary-hover"
         >
           <Link href={`/combos/${combo.id}`}>상세보기</Link>
         </Button>
@@ -485,7 +485,7 @@ function CombosPageInner() {
         description="여러 레시피를 하나로 조합해보세요."
         action={
           <Button
-            className="h-10 self-start rounded-lg bg-[#34783f] px-4 text-sm font-semibold text-white hover:bg-[#2f6f39] md:self-auto"
+            className="h-10 self-start rounded-lg bg-primary px-4 text-sm font-semibold text-white hover:bg-primary-hover md:self-auto"
             onClick={handleCreate}
           >
             <Plus className="mr-1.5 h-4 w-4" />

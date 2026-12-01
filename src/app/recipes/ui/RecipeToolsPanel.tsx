@@ -20,7 +20,7 @@ export default function RecipeToolsPanel({ tools }: Props) {
     <section className="space-y-5 border-t border-zinc-200 pt-8">
       <div className="flex items-center justify-between">
         <h2 className="flex items-center gap-3 text-xl font-black text-zinc-950">
-          <Wrench className="h-5 w-5 text-[#15933d]" />
+          <Wrench className="h-5 w-5 text-primary" />
           사용 도구
         </h2>
         <span className="text-sm font-medium text-zinc-500">총 {items.length}개</span>

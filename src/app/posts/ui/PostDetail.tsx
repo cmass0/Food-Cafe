@@ -37,18 +37,18 @@ export default function PostDetail({ post }: { post: Post }) {
           aria-label="경로"
           className="flex items-center gap-2 text-sm font-medium text-zinc-500"
         >
-          <Link href="/" className="rounded-sm p-0.5 hover:text-[#34783f]" aria-label="홈">
+          <Link href="/" className="rounded-sm p-0.5 hover:text-primary" aria-label="홈">
             <Home className="h-4 w-4" />
           </Link>
           <ChevronRight className="h-3.5 w-3.5 text-zinc-400" />
-          <Link href="/posts" className="hover:text-[#34783f]">
+          <Link href="/posts" className="hover:text-primary">
             커뮤니티
           </Link>
           <ChevronRight className="h-3.5 w-3.5 text-zinc-400" />
           <span className="font-semibold text-zinc-800">{boardLabel}</span>
         </nav>
 
-        <span className="mt-8 inline-flex rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-[#16883d]">
+        <span className="mt-8 inline-flex rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-primary">
           {boardLabel}
         </span>
         <h1 className="mt-4 break-words text-3xl font-black tracking-tight text-zinc-950 sm:text-[2rem]">
@@ -58,7 +58,7 @@ export default function PostDetail({ post }: { post: Post }) {
         <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-zinc-500">
           <div className="inline-flex items-center gap-2">
             <Avatar className="h-7 w-7">
-              <AvatarFallback className="bg-emerald-100 text-[11px] font-bold text-[#16883d]">
+              <AvatarFallback className="bg-emerald-100 text-[11px] font-bold text-primary">
                 {initials(post.writerName)}
               </AvatarFallback>
             </Avatar>

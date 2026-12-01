@@ -46,7 +46,7 @@ export function ImageUploadField({
                     className="h-full w-full object-cover"
                   />
                   {index === 0 ? (
-                    <span className="absolute left-2 top-2 rounded-md bg-green-600 px-1.5 py-0.5 text-[11px] font-semibold text-white">
+                    <span className="absolute left-2 top-2 rounded-md bg-primary px-1.5 py-0.5 text-[11px] font-semibold text-white">
                       대표
                     </span>
                   ) : null}
@@ -64,7 +64,7 @@ export function ImageUploadField({
               ))}
               {imagePreviews.length < MAX_IMAGES ? (
                 <li>
-                  <label className="flex aspect-square cursor-pointer flex-col items-center justify-center gap-1.5 rounded-xl border-2 border-dashed border-border text-muted-foreground transition-colors focus-within:ring-3 focus-within:ring-green-500/30 hover:border-green-400 hover:bg-green-50/50 hover:text-green-700 dark:hover:bg-green-950/30 dark:hover:text-green-400">
+                  <label className="flex aspect-square cursor-pointer flex-col items-center justify-center gap-1.5 rounded-xl border-2 border-dashed border-border text-muted-foreground transition-colors focus-within:ring-3 focus-within:ring-primary/30 hover:border-green-400 hover:bg-green-50/50 hover:text-primary dark:hover:bg-green-950/30 dark:hover:text-green-400">
                     <ImagePlus className="size-6" aria-hidden="true" />
                     <span className="text-xs font-medium">사진 추가</span>
                     <FormControl>

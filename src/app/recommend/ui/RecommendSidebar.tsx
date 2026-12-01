@@ -46,7 +46,7 @@ export function RecommendSidebar({
             <TabsTrigger
               key={tab.value}
               value={tab.value}
-              className="rounded-lg py-2 text-sm data-[state=active]:bg-white data-[state=active]:font-bold data-[state=active]:text-[#34783f] data-[state=active]:shadow-sm"
+              className="rounded-lg py-2 text-sm data-[state=active]:bg-white data-[state=active]:font-bold data-[state=active]:text-primary data-[state=active]:shadow-sm"
             >
               {tab.label}
             </TabsTrigger>

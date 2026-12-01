@@ -103,7 +103,7 @@ export default function RecipeImageGallery({ images, title }: RecipeImageGallery
                   // 모바일은 3장, 넓은 화면은 4장이 한 화면에 보인다.
                   "relative aspect-[4/3] w-[calc((100%-1.5rem)/3)] shrink-0 snap-start overflow-hidden rounded-md bg-emerald-50 transition sm:w-[calc((100%-2.25rem)/4)]",
                   index === selected
-                    ? "ring-2 ring-[#34783f] ring-offset-2"
+                    ? "ring-2 ring-primary ring-offset-2"
                     : "opacity-70 hover:opacity-100"
                 )}
               >

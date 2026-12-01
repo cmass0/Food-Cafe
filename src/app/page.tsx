@@ -445,7 +445,7 @@ export default async function Home() {
             >
               <span
                 className={`grid h-12 w-12 place-items-center rounded-full ${
-                  key === null ? "bg-emerald-100 text-[#34783f]" : "bg-[#f7f4ef] text-zinc-700"
+                  key === null ? "bg-emerald-100 text-primary" : "bg-[#f7f4ef] text-zinc-700"
                 }`}
               >
                 <Icon className="h-5 w-5" />
@@ -590,7 +590,7 @@ export default async function Home() {
             </p>
             <Link
               href="/recipes/new"
-              className="mt-5 inline-flex items-center gap-2 rounded-lg bg-[#34783f] px-4 py-3 text-sm font-bold text-white hover:bg-[#2f6f39]"
+              className="mt-5 inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-bold text-white hover:bg-primary-hover"
             >
               <PencilLine className="h-4 w-4" />
               레시피 등록하기

@@ -97,7 +97,7 @@ function RecipeResultCard({ recipe, viewMode }: { recipe: Recipe; viewMode: View
         <Link
           href={`/recipes?search=${encodeURIComponent(tag)}&searchField=tag_title`}
           prefetch={false}
-          className="hidden w-fit rounded-full bg-emerald-50 px-3 py-1 text-xs font-black text-[#34783f] transition hover:bg-emerald-100 md:block"
+          className="hidden w-fit rounded-full bg-emerald-50 px-3 py-1 text-xs font-black text-primary transition hover:bg-emerald-100 md:block"
         >
           #{tag}
         </Link>
@@ -142,16 +142,16 @@ export default function SearchResultRecipe({
     <section>
       <header className="mb-5 flex items-center justify-between gap-4">
         <div className="flex items-center gap-3">
-          <span className="grid h-6 w-6 place-items-center rounded-md bg-emerald-50 text-[#34783f]">
+          <span className="grid h-6 w-6 place-items-center rounded-md bg-emerald-50 text-primary">
             <ChefHat className="h-4 w-4" />
           </span>
           <h2 className="text-xl font-black tracking-tight text-zinc-950">레시피</h2>
-          <span className="text-base font-black text-[#34783f]">{formatCount(recipes.total)}</span>
+          <span className="text-base font-black text-primary">{formatCount(recipes.total)}</span>
         </div>
         <Link
           href={buildMoreHref(queryText)}
           prefetch={false}
-          className="text-sm font-bold text-zinc-500 transition hover:text-[#34783f]"
+          className="text-sm font-bold text-zinc-500 transition hover:text-primary"
         >
           더보기
         </Link>

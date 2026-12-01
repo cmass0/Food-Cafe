@@ -33,7 +33,7 @@ export function FormSection({ step, title, description, aside, children }: FormS
         <div className="flex min-w-0 items-start gap-3">
           <span
             aria-hidden="true"
-            className="mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full bg-green-600 text-xs font-bold text-white"
+            className="mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full bg-primary text-xs font-bold text-white"
           >
             {step}
           </span>

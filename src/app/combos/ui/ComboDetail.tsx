@@ -64,11 +64,11 @@ export default function ComboDetail({
   return (
     <article className="space-y-10">
       <nav className="flex items-center gap-2 text-sm font-medium text-zinc-500">
-        <Link href="/" className="transition hover:text-[#34783f]">
+        <Link href="/" className="transition hover:text-primary">
           홈
         </Link>
         <ChevronRight className="h-4 w-4" />
-        <Link href="/combos" className="transition hover:text-[#34783f]">
+        <Link href="/combos" className="transition hover:text-primary">
           조합
         </Link>
         <ChevronRight className="h-4 w-4" />
@@ -179,7 +179,7 @@ export default function ComboDetail({
       <section className="space-y-5">
         <div className="flex items-center justify-between">
           <h2 className="flex items-center gap-3 text-xl font-black text-zinc-950">
-            <Layers className="h-5 w-5 text-[#15933d]" />
+            <Layers className="h-5 w-5 text-primary" />
             조합 구성
           </h2>
           <span className="text-sm font-medium text-zinc-500">총 {items.length}개</span>
@@ -195,7 +195,7 @@ export default function ComboDetail({
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <p className="flex items-center gap-2 text-sm font-bold text-zinc-700">
-                    <ChefHat className="h-4 w-4 text-[#15933d]" />
+                    <ChefHat className="h-4 w-4 text-primary" />
                     레시피 구성
                   </p>
                   <span className="text-sm font-medium text-zinc-500">{recipeItems.length}개</span>
@@ -261,7 +261,7 @@ export default function ComboDetail({
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <p className="flex items-center gap-2 text-sm font-bold text-zinc-700">
-                    <Package className="h-4 w-4 text-[#15933d]" />
+                    <Package className="h-4 w-4 text-primary" />
                     상품 구성
                   </p>
                   <span className="text-sm font-medium text-zinc-500">{productItems.length}개</span>
@@ -313,7 +313,7 @@ export default function ComboDetail({
       {steps.length > 0 ? (
         <section className="border-t border-zinc-200 pt-8">
           <h2 className="flex items-center gap-3 text-xl font-black text-zinc-950">
-            <ChefHat className="h-5 w-5 text-[#15933d]" />
+            <ChefHat className="h-5 w-5 text-primary" />
             조리 단계
           </h2>
 
@@ -324,7 +324,7 @@ export default function ComboDetail({
                 className="grid gap-4 sm:grid-cols-[44px_1fr]"
               >
                 <div className="flex justify-center sm:block">
-                  <span className="grid h-9 w-9 place-items-center rounded-full bg-[#34783f] text-sm font-black text-white">
+                  <span className="grid h-9 w-9 place-items-center rounded-full bg-primary text-sm font-black text-white">
                     {index + 1}
                   </span>
                 </div>
