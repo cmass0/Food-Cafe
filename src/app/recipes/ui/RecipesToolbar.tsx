@@ -97,7 +97,7 @@ export default function RecipesToolbar({
               <TabsTrigger
                 key={key}
                 value={key}
-                className="h-8 rounded-full px-4 text-sm font-semibold text-zinc-500 hover:text-zinc-800 data-[state=active]:bg-white data-[state=active]:text-zinc-900 data-[state=active]:shadow-sm"
+                className="h-8 rounded-full px-4 text-sm font-semibold text-zinc-600 hover:text-zinc-800 data-[state=active]:bg-white data-[state=active]:text-zinc-900 data-[state=active]:shadow-sm"
               >
                 {title}
               </TabsTrigger>
@@ -133,7 +133,8 @@ export default function RecipesToolbar({
           value={searchText}
           onChange={(event) => setSearchText(event.target.value)}
           placeholder="레시피 검색..."
-          className="h-full min-w-0 flex-1 rounded-none border-0 bg-transparent px-4 text-sm shadow-none outline-none placeholder:text-zinc-400 focus-visible:ring-0"
+          aria-label="레시피 검색어"
+          className="h-full min-w-0 flex-1 rounded-none border-0 bg-transparent px-4 text-sm shadow-none outline-none placeholder:text-zinc-500 focus-visible:ring-0"
         />
         <Button
           type="submit"

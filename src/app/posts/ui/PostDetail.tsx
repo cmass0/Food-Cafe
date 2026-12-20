@@ -40,11 +40,11 @@ export default function PostDetail({ post }: { post: Post }) {
           <Link href="/" className="rounded-sm p-0.5 hover:text-[#34783f]" aria-label="홈">
             <Home className="h-4 w-4" />
           </Link>
-          <ChevronRight className="h-3.5 w-3.5 text-zinc-400" />
+          <ChevronRight className="h-3.5 w-3.5 text-zinc-500" />
           <Link href="/posts" className="hover:text-[#34783f]">
             커뮤니티
           </Link>
-          <ChevronRight className="h-3.5 w-3.5 text-zinc-400" />
+          <ChevronRight className="h-3.5 w-3.5 text-zinc-500" />
           <span className="font-semibold text-zinc-800">{boardLabel}</span>
         </nav>
 
