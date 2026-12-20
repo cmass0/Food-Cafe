@@ -88,12 +88,12 @@ export default function CombosToolbar({
           </p>
         ) : null}
         <Tabs value={sort} onValueChange={handleSortChange}>
-          <TabsList className="h-10 rounded-full bg-zinc-100 p-1">
+          <TabsList className="h-12 rounded-full sm:h-10 bg-zinc-100 p-1">
             {SORT_OPTIONS.map((option) => (
               <TabsTrigger
                 key={option.value}
                 value={option.value}
-                className="h-8 rounded-full px-4 text-sm font-semibold text-zinc-500 hover:text-zinc-800 data-[state=active]:bg-white data-[state=active]:text-zinc-900 data-[state=active]:shadow-sm"
+                className="h-10 rounded-full px-4 text-sm font-semibold sm:h-8 text-zinc-600 hover:text-zinc-800 data-[state=active]:bg-white data-[state=active]:text-zinc-900 data-[state=active]:shadow-sm"
               >
                 {option.label}
               </TabsTrigger>
@@ -129,14 +129,15 @@ export default function CombosToolbar({
           value={searchText}
           onChange={(event) => setSearchText(event.target.value)}
           placeholder="조합 검색..."
-          className="h-full min-w-0 flex-1 rounded-none border-0 bg-transparent px-4 text-sm shadow-none outline-none placeholder:text-zinc-400 focus-visible:ring-0"
+          aria-label="조합 검색어"
+          className="h-full min-w-0 flex-1 rounded-none border-0 bg-transparent px-4 text-sm shadow-none outline-none placeholder:text-zinc-500 focus-visible:ring-0"
         />
         <Button
           type="submit"
           variant="ghost"
           size="icon"
           aria-label="검색"
-          className="mr-1 h-9 w-9 shrink-0 rounded-full text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900"
+          className="mr-1 h-10 w-10 shrink-0 sm:h-9 sm:w-9 rounded-full text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900"
         >
           <Search className="h-[18px] w-[18px]" />
         </Button>

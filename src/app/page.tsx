@@ -274,12 +274,12 @@ function RecipeCard({ item, index }: { item: FeedItem; index: number }) {
         <h3 className="line-clamp-1 text-sm font-bold text-zinc-950">{item.title}</h3>
         <p className="line-clamp-1 text-xs text-zinc-500">{item.summary}</p>
         <div className="flex items-center gap-2 pt-1 text-xs text-zinc-500">
-          <span className="grid h-5 w-5 place-items-center rounded-full bg-emerald-100 text-[10px] font-bold text-emerald-700">
+          <span className="grid h-5 w-5 place-items-center rounded-full bg-emerald-100 text-xs font-bold text-emerald-700">
             {initials(item.writerName)}
           </span>
           <span className="line-clamp-1">{item.writerName}</span>
         </div>
-        <div className="flex items-center gap-4 pt-1 text-xs text-zinc-400">
+        <div className="flex items-center gap-4 pt-1 text-xs text-zinc-500">
           <span className="flex items-center gap-1">
             <Eye className="h-3.5 w-3.5" />
             {formatCount(item.views)}
@@ -312,13 +312,13 @@ function CommunityCard({ post }: { post: TrendingContentItem }) {
         {post.summary ?? "FoodCafe 커뮤니티에서 나누는 요리 이야기입니다."}
       </p>
       <div className="mt-4 flex items-center gap-2 text-xs text-zinc-500">
-        <span className="grid h-5 w-5 place-items-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">
+        <span className="grid h-5 w-5 place-items-center rounded-full bg-blue-100 text-xs font-bold text-blue-700">
           {initials(writerName)}
         </span>
         <span>{writerName}</span>
         <span>{formatAge(new Date(post.createdAt))}</span>
       </div>
-      <div className="mt-4 flex gap-4 text-xs text-zinc-400">
+      <div className="mt-4 flex gap-4 text-xs text-zinc-500">
         <span className="flex items-center gap-1">
           <MessageCircle className="h-3.5 w-3.5" />
           {formatCount(post.recentCommentCount)}
@@ -428,8 +428,8 @@ export default async function Home() {
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#fbfaf7] via-white/20 to-transparent" />
             <div className="absolute right-10 top-10 rounded-lg bg-white/80 px-5 py-4 text-center shadow-sm backdrop-blur">
-              <p className="font-serif text-2xl italic text-amber-800/60">Recipe</p>
-              <p className="mt-1 text-xs text-zinc-400">fresh daily table</p>
+              <p className="font-serif text-2xl italic text-amber-800">Recipe</p>
+              <p className="mt-1 text-xs text-zinc-600">fresh daily table</p>
             </div>
           </div>
         </div>
@@ -445,7 +445,7 @@ export default async function Home() {
             >
               <span
                 className={`grid h-12 w-12 place-items-center rounded-full ${
-                  key === null ? "bg-emerald-100 text-[#34783f]" : "bg-[#f7f4ef] text-zinc-700"
+                  key === null ? "bg-emerald-100 text-primary" : "bg-[#f7f4ef] text-zinc-700"
                 }`}
               >
                 <Icon className="h-5 w-5" />
@@ -590,7 +590,7 @@ export default async function Home() {
             </p>
             <Link
               href="/recipes/new"
-              className="mt-5 inline-flex items-center gap-2 rounded-lg bg-[#34783f] px-4 py-3 text-sm font-bold text-white hover:bg-[#2f6f39]"
+              className="mt-5 inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-bold text-white hover:bg-primary-hover"
             >
               <PencilLine className="h-4 w-4" />
               레시피 등록하기
@@ -615,7 +615,7 @@ export default async function Home() {
               요리로 연결되는 따뜻한 커뮤니티
             </p>
           </div>
-          <p className="text-xs text-zinc-400">© 2026 FoodCafe. All rights reserved.</p>
+          <p className="text-xs text-zinc-500">© 2026 FoodCafe. All rights reserved.</p>
         </div>
       </footer>
     </main>

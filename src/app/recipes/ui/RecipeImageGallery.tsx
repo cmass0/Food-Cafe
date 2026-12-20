@@ -103,7 +103,7 @@ export default function RecipeImageGallery({ images, title }: RecipeImageGallery
                   // 모바일은 3장, 넓은 화면은 4장이 한 화면에 보인다.
                   "relative aspect-[4/3] w-[calc((100%-1.5rem)/3)] shrink-0 snap-start overflow-hidden rounded-md bg-emerald-50 transition sm:w-[calc((100%-2.25rem)/4)]",
                   index === selected
-                    ? "ring-2 ring-[#34783f] ring-offset-2"
+                    ? "ring-2 ring-primary ring-offset-2"
                     : "opacity-70 hover:opacity-100"
                 )}
               >
@@ -115,7 +115,7 @@ export default function RecipeImageGallery({ images, title }: RecipeImageGallery
                   className="object-cover"
                 />
                 {index === 0 ? (
-                  <span className="absolute left-1.5 top-1.5 rounded bg-white/90 px-1.5 py-0.5 text-[10px] font-bold text-zinc-700">
+                  <span className="absolute left-1.5 top-1.5 rounded bg-white/90 px-1.5 py-0.5 text-xs font-bold text-zinc-700">
                     대표
                   </span>
                 ) : null}

@@ -67,7 +67,7 @@ export default function PasswordResetRequestForm({
           onChange={(event) => setEmail(event.target.value)}
           aria-invalid={emailError ? true : undefined}
           aria-describedby={emailError ? "recovery-email-error" : undefined}
-          className="h-12 rounded-lg border-zinc-300 bg-white px-4 text-base shadow-none placeholder:text-zinc-400 focus-visible:border-[#438e4d] focus-visible:ring-[#438e4d]/20 md:text-sm"
+          className="h-12 rounded-lg border-zinc-300 bg-white px-4 text-base shadow-none placeholder:text-zinc-500 focus-visible:border-[#438e4d] focus-visible:ring-[#438e4d]/20 md:text-sm"
         />
         {emailError ? (
           <p id="recovery-email-error" role="alert" className="text-sm text-destructive">
@@ -90,7 +90,7 @@ export default function PasswordResetRequestForm({
       <Button
         type={hasSent ? "button" : "submit"}
         disabled={pending || hasSent}
-        className="h-12 rounded-lg bg-[#34783f] text-base font-bold text-white hover:bg-[#2f6f39]"
+        className="h-12 rounded-lg bg-primary text-base font-bold text-white hover:bg-primary-hover"
       >
         {hasSent ? "변경 링크 전송 완료" : pending ? "변경 링크 전송 중..." : "변경 링크 전송하기"}
       </Button>
@@ -99,7 +99,7 @@ export default function PasswordResetRequestForm({
           type="submit"
           variant="ghost"
           disabled={pending || !canResend}
-          className="-mt-2 h-auto py-2 text-sm font-semibold text-zinc-500 hover:bg-transparent hover:text-[#34783f]"
+          className="-mt-2 h-auto py-2 text-sm font-semibold text-zinc-500 hover:bg-transparent hover:text-primary"
         >
           {pending
             ? "다시 전송 중..."

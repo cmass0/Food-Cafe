@@ -91,7 +91,7 @@ export function WritingAssistantWorkspace({ kind, children }: WritingAssistantWo
                   className="h-auto w-full justify-between gap-3 whitespace-normal rounded-2xl border-green-200 bg-green-50/60 p-4 text-left hover:bg-green-50 dark:border-green-900 dark:bg-green-950/20 dark:hover:bg-green-950/40"
                 >
                   <span className="flex min-w-0 items-center gap-3">
-                    <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-green-600 text-white shadow-sm">
+                    <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-primary text-white shadow-sm">
                       <Sparkles className="size-[18px]" aria-hidden="true" />
                     </span>
                     <span>

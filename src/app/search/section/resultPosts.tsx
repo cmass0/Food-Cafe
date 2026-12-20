@@ -68,13 +68,13 @@ function PostResultCard({ post, viewMode }: { post: Post; viewMode: ViewMode }) 
       </Link>
 
       <div className="mt-4 flex items-center gap-2 text-xs font-medium text-zinc-500">
-        <span className="grid h-6 w-6 place-items-center rounded-full bg-emerald-100 text-[11px] font-black text-emerald-700">
+        <span className="grid h-6 w-6 place-items-center rounded-full bg-emerald-100 text-xs font-black text-emerald-700">
           {post.writerName.slice(0, 1).toUpperCase() || "U"}
         </span>
         <Link
           href={post.writerUid ? `/profile/${post.writerUid}` : "/posts"}
           prefetch={false}
-          className="min-w-0 truncate transition hover:text-[#34783f]"
+          className="min-w-0 truncate transition hover:text-primary"
         >
           {post.writerName}
         </Link>
@@ -118,12 +118,12 @@ export default function SearchResultPosts({
             <MessageCircle className="h-4 w-4" />
           </span>
           <h2 className="text-xl font-black tracking-tight text-zinc-950">커뮤니티</h2>
-          <span className="text-base font-black text-[#34783f]">{formatCount(posts.total)}</span>
+          <span className="text-base font-black text-primary">{formatCount(posts.total)}</span>
         </div>
         <Link
           href={buildMoreHref(queryText)}
           prefetch={false}
-          className="text-sm font-bold text-zinc-500 transition hover:text-[#34783f]"
+          className="text-sm font-bold text-zinc-500 transition hover:text-primary"
         >
           더보기
         </Link>

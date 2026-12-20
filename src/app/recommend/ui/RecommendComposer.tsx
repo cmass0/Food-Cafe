@@ -36,7 +36,7 @@ export function RecommendComposer({
         size="icon"
         disabled={cannotSubmit}
         aria-label="메시지 보내기"
-        className="absolute bottom-3 right-3 bg-[#34783f] text-white hover:bg-[#2f6f39]"
+        className="absolute bottom-3 right-3 bg-primary text-white hover:bg-primary-hover"
       >
         {isLoading ? (
           <LoaderCircle className="h-5 w-5 animate-spin" />
