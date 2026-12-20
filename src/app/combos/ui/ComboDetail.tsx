@@ -329,8 +329,10 @@ export default function ComboDetail({
                   </span>
                 </div>
                 <div className="rounded-lg border border-zinc-200 bg-white p-4 shadow-sm">
-                  <h3 className="font-black text-zinc-950">Step {index + 1}</h3>
-                  <p className="mt-2 whitespace-pre-line text-sm leading-7 text-zinc-600">{step}</p>
+                  <h3 className="font-semibold text-zinc-950">{index + 1}단계</h3>
+                  <p className="mt-2 whitespace-pre-line text-base leading-7 text-zinc-700">
+                    {step}
+                  </p>
                 </div>
               </li>
             ))}
