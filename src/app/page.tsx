@@ -274,7 +274,7 @@ function RecipeCard({ item, index }: { item: FeedItem; index: number }) {
         <h3 className="line-clamp-1 text-sm font-bold text-zinc-950">{item.title}</h3>
         <p className="line-clamp-1 text-xs text-zinc-500">{item.summary}</p>
         <div className="flex items-center gap-2 pt-1 text-xs text-zinc-500">
-          <span className="grid h-5 w-5 place-items-center rounded-full bg-emerald-100 text-[10px] font-bold text-emerald-700">
+          <span className="grid h-5 w-5 place-items-center rounded-full bg-emerald-100 text-xs font-bold text-emerald-700">
             {initials(item.writerName)}
           </span>
           <span className="line-clamp-1">{item.writerName}</span>
@@ -312,7 +312,7 @@ function CommunityCard({ post }: { post: TrendingContentItem }) {
         {post.summary ?? "FoodCafe 커뮤니티에서 나누는 요리 이야기입니다."}
       </p>
       <div className="mt-4 flex items-center gap-2 text-xs text-zinc-500">
-        <span className="grid h-5 w-5 place-items-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">
+        <span className="grid h-5 w-5 place-items-center rounded-full bg-blue-100 text-xs font-bold text-blue-700">
           {initials(writerName)}
         </span>
         <span>{writerName}</span>

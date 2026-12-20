@@ -99,8 +99,8 @@ export function WritingDraftPreview({ response }: WritingDraftPreviewProps) {
                 <span
                   className={
                     item.type === "recipe"
-                      ? "mt-0.5 shrink-0 rounded-md bg-green-50 px-1.5 py-0.5 text-[11px] font-semibold text-green-700 dark:bg-green-950 dark:text-green-400"
-                      : "mt-0.5 shrink-0 rounded-md bg-muted px-1.5 py-0.5 text-[11px] font-semibold text-muted-foreground"
+                      ? "mt-0.5 shrink-0 rounded-md bg-green-50 px-1.5 py-0.5 text-xs font-semibold text-green-700 dark:bg-green-950 dark:text-green-400"
+                      : "mt-0.5 shrink-0 rounded-md bg-muted px-1.5 py-0.5 text-xs font-semibold text-muted-foreground"
                   }
                 >
                   {item.type === "recipe" ? "레시피" : "상품"}
@@ -123,7 +123,7 @@ export function WritingDraftPreview({ response }: WritingDraftPreviewProps) {
         <ol className="space-y-3">
           {draft.steps.map((step, index) => (
             <li key={index} className="flex gap-3 text-sm leading-6">
-              <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-green-600 text-[11px] font-semibold text-white">
+              <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-green-600 text-xs font-semibold text-white">
                 {index + 1}
               </span>
               <p className="min-w-0">{step.description}</p>

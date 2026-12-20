@@ -10,6 +10,13 @@ body {
   margin: 0;
 }
 
+@theme {
+  /* 한글·영문 모두 Pretendard. 글자 수에 맞춰 필요한 조각만 내려받는다(dynamic subset). */
+  --font-sans:
+    "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui,
+    "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -115,6 +122,37 @@ body {
   --sidebar-accent-foreground: oklch(0.985 0.002 247.839);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.551 0.027 264.364);
+}
+
+/* 동작 줄이기: 이동·확대만 끄고, 색·투명도 변화는 남겨 반응은 계속 보이게 한다.
+   Tailwind 4는 transform 대신 translate·scale 속성을 쓴다. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  [class*="hover:-translate-y"]:hover,
+  [class*="hover:translate-y"]:hover,
+  [class*="hover:scale"]:hover,
+  .group:hover [class*="group-hover:scale"],
+  .group:hover [class*="group-hover:-translate"],
+  .group:hover [class*="group-hover:translate"] {
+    translate: none !important;
+    scale: none !important;
+  }
+
+  /* tailwindcss-animate: 열고 닫힐 때 미끄러짐·확대는 빼고 페이드만 남긴다. */
+  [class*="zoom-in"],
+  [class*="zoom-out"],
+  [class*="slide-in"],
+  [class*="slide-out"] {
+    --tw-enter-scale: 1;
+    --tw-exit-scale: 1;
+    --tw-enter-translate-x: 0;
+    --tw-enter-translate-y: 0;
+    --tw-exit-translate-x: 0;
+    --tw-exit-translate-y: 0;
+  }
 }
 
 @layer base {
