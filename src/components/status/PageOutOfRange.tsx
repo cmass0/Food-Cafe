@@ -43,7 +43,7 @@ export default function PageOutOfRange({ pageParam = "page", compact = false, cl
         )}
       >
         <FileSearch
-          className={cn("shrink-0 text-zinc-400", compact ? "size-5" : "mb-3 size-8")}
+          className={cn("shrink-0 text-zinc-500", compact ? "size-5" : "mb-3 size-8")}
           aria-hidden="true"
         />
         <div>

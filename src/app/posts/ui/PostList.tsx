@@ -161,7 +161,7 @@ export default function PostList({
               const writerContent = (
                 <>
                   <Avatar className="h-7 w-7 opacity-80">
-                    <AvatarFallback className="border border-zinc-200 bg-zinc-100 text-[11px] font-semibold text-zinc-500">
+                    <AvatarFallback className="border border-zinc-200 bg-zinc-100 text-xs font-semibold text-zinc-500">
                       {initials(writerName)}
                     </AvatarFallback>
                   </Avatar>

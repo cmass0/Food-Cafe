@@ -48,7 +48,7 @@ export default function PasswordField({
           type="button"
           onClick={() => setVisible((current) => !current)}
           disabled={disabled}
-          className="group absolute right-0 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-md text-zinc-400 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600/30 disabled:pointer-events-none disabled:opacity-50"
+          className="group absolute right-0 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-md text-zinc-500 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600/30 disabled:pointer-events-none disabled:opacity-50"
           aria-label={`${label} ${visible ? "숨기기" : "보기"}`}
           aria-pressed={visible}
         >

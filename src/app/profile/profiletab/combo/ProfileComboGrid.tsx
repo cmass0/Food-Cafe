@@ -93,12 +93,12 @@ export default function ProfileComboGrid({ combos, view = "grid" }: Props) {
                 ) : null}
                 <div className="mt-4 flex flex-wrap gap-2">
                   {combo.difficulty ? (
-                    <Badge className="rounded-full border-0 bg-emerald-50 px-3 py-1 text-[11px] font-semibold text-zinc-700 hover:bg-emerald-50">
+                    <Badge className="rounded-full border-0 bg-emerald-50 px-3 py-1 text-xs font-semibold text-zinc-700 hover:bg-emerald-50">
                       {combo.difficulty}
                     </Badge>
                   ) : null}
                   {combo.timeMinutes ? (
-                    <Badge className="rounded-full border-0 bg-zinc-100 px-3 py-1 text-[11px] font-semibold text-zinc-700 hover:bg-zinc-100">
+                    <Badge className="rounded-full border-0 bg-zinc-100 px-3 py-1 text-xs font-semibold text-zinc-700 hover:bg-zinc-100">
                       <Clock3 className="mr-1 h-3 w-3" aria-hidden="true" />
                       {combo.timeMinutes}분
                     </Badge>
@@ -106,7 +106,7 @@ export default function ProfileComboGrid({ combos, view = "grid" }: Props) {
                   {tags.map((tag) => (
                     <Badge
                       key={tag}
-                      className="rounded-full border-0 bg-zinc-100 px-3 py-1 text-[11px] font-semibold text-zinc-700 hover:bg-zinc-100"
+                      className="rounded-full border-0 bg-zinc-100 px-3 py-1 text-xs font-semibold text-zinc-700 hover:bg-zinc-100"
                     >
                       {tag}
                     </Badge>

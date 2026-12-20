@@ -67,7 +67,7 @@ export default function PasswordResetRequestForm({
           onChange={(event) => setEmail(event.target.value)}
           aria-invalid={emailError ? true : undefined}
           aria-describedby={emailError ? "recovery-email-error" : undefined}
-          className="h-12 rounded-lg border-zinc-300 bg-white px-4 text-base shadow-none placeholder:text-zinc-400 focus-visible:border-[#438e4d] focus-visible:ring-[#438e4d]/20 md:text-sm"
+          className="h-12 rounded-lg border-zinc-300 bg-white px-4 text-base shadow-none placeholder:text-zinc-500 focus-visible:border-[#438e4d] focus-visible:ring-[#438e4d]/20 md:text-sm"
         />
         {emailError ? (
           <p id="recovery-email-error" role="alert" className="text-sm text-destructive">
