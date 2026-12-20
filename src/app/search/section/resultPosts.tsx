@@ -74,7 +74,7 @@ function PostResultCard({ post, viewMode }: { post: Post; viewMode: ViewMode }) 
         <Link
           href={post.writerUid ? `/profile/${post.writerUid}` : "/posts"}
           prefetch={false}
-          className="min-w-0 truncate transition hover:text-[#34783f]"
+          className="min-w-0 truncate transition hover:text-primary"
         >
           {post.writerName}
         </Link>
@@ -118,12 +118,12 @@ export default function SearchResultPosts({
             <MessageCircle className="h-4 w-4" />
           </span>
           <h2 className="text-xl font-black tracking-tight text-zinc-950">커뮤니티</h2>
-          <span className="text-base font-black text-[#34783f]">{formatCount(posts.total)}</span>
+          <span className="text-base font-black text-primary">{formatCount(posts.total)}</span>
         </div>
         <Link
           href={buildMoreHref(queryText)}
           prefetch={false}
-          className="text-sm font-bold text-zinc-500 transition hover:text-[#34783f]"
+          className="text-sm font-bold text-zinc-500 transition hover:text-primary"
         >
           더보기
         </Link>
