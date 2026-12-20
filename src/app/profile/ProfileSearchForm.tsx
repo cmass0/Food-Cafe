@@ -28,12 +28,12 @@ export default function ProfileSearchForm({
       {sort ? <input type="hidden" name="sort" value={sort} /> : null}
       {view ? <input type="hidden" name="view" value={view} /> : null}
       <Search
-        className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400"
+        className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-500"
         aria-hidden="true"
       />
       <Input
         name="search"
-        className="h-12 rounded-lg border-zinc-200 bg-white pl-11 pr-4 text-sm shadow-sm placeholder:text-zinc-400 focus-visible:ring-emerald-600"
+        className="h-12 rounded-lg border-zinc-200 bg-white pl-11 pr-4 text-sm shadow-sm placeholder:text-zinc-500 focus-visible:ring-emerald-600"
         placeholder={placeholder}
         defaultValue={search ?? ""}
       />

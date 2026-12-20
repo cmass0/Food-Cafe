@@ -13,7 +13,7 @@ type RankingGridProps = {
 
 const rankBadges = [
   { bg: "bg-amber-300", text: "text-amber-900", label: "1st" },
-  { bg: "bg-slate-200", text: "text-slate-800", label: "2nd" },
+  { bg: "bg-zinc-200", text: "text-zinc-800", label: "2nd" },
   { bg: "bg-orange-300", text: "text-orange-950", label: "3rd" },
 ];
 
