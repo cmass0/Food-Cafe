@@ -68,7 +68,7 @@ function PostResultCard({ post, viewMode }: { post: Post; viewMode: ViewMode }) 
       </Link>
 
       <div className="mt-4 flex items-center gap-2 text-xs font-medium text-zinc-500">
-        <span className="grid h-6 w-6 place-items-center rounded-full bg-emerald-100 text-[11px] font-black text-emerald-700">
+        <span className="grid h-6 w-6 place-items-center rounded-full bg-emerald-100 text-xs font-black text-emerald-700">
           {post.writerName.slice(0, 1).toUpperCase() || "U"}
         </span>
         <Link

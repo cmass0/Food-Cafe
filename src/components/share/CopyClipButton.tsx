@@ -55,7 +55,7 @@ export function CopyClipButton({ currentUrl, className, children, label = "URL" 
       <button
         className={
           className ??
-          "inline-flex h-[69px] w-[68px] items-center justify-center rounded-md border border-border/70 bg-white text-slate-700 shadow-sm transition hover:bg-slate-50"
+          "inline-flex h-[69px] w-[68px] items-center justify-center rounded-md border border-border/70 bg-white text-zinc-700 shadow-sm transition hover:bg-zinc-50"
         }
         type="button"
         onClick={copyClip}

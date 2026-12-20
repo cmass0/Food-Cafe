@@ -221,7 +221,7 @@ function ComboPreviewPanel({ combo }: { combo: Combos | null }) {
 
         <section className="mt-5 min-h-0 border-t border-zinc-100 pt-4">
           <h3 className="text-sm font-semibold text-zinc-900">
-            구성 <span className="ml-0.5 text-zinc-400">{activeItems.length}</span>
+            구성 <span className="ml-0.5 text-zinc-500">{activeItems.length}</span>
           </h3>
           {activeItems.length ? (
             <ol className="mt-3 max-h-[208px] space-y-3 overflow-y-auto overscroll-contain pr-1">
@@ -480,12 +480,12 @@ function CombosPageInner() {
               </p>
             ) : null}
             <Tabs value={sort} onValueChange={(value) => setSort(parseSort(value))}>
-              <TabsList className="h-10 rounded-full bg-zinc-100 p-1">
+              <TabsList className="h-12 rounded-full sm:h-10 bg-zinc-100 p-1">
                 {SORT_OPTIONS.map((option) => (
                   <TabsTrigger
                     key={option.value}
                     value={option.value}
-                    className="h-8 rounded-full px-4 text-sm font-semibold text-zinc-500 hover:text-zinc-800 data-[state=active]:bg-white data-[state=active]:text-zinc-900 data-[state=active]:shadow-sm"
+                    className="h-10 rounded-full px-4 text-sm font-semibold sm:h-8 text-zinc-600 hover:text-zinc-800 data-[state=active]:bg-white data-[state=active]:text-zinc-900 data-[state=active]:shadow-sm"
                   >
                     {option.label}
                   </TabsTrigger>
@@ -521,14 +521,15 @@ function CombosPageInner() {
               value={searchText}
               onChange={(event) => setSearchText(event.target.value)}
               placeholder="조합 검색..."
-              className="h-full min-w-0 flex-1 rounded-none border-0 bg-transparent px-4 text-sm shadow-none outline-none placeholder:text-zinc-400 focus-visible:ring-0"
+              aria-label="조합 검색어"
+              className="h-full min-w-0 flex-1 rounded-none border-0 bg-transparent px-4 text-sm shadow-none outline-none placeholder:text-zinc-500 focus-visible:ring-0"
             />
             <Button
               type="submit"
               variant="ghost"
               size="icon"
               aria-label="검색"
-              className="mr-1 h-9 w-9 shrink-0 rounded-full text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900"
+              className="mr-1 h-10 w-10 shrink-0 sm:h-9 sm:w-9 rounded-full text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900"
             >
               <Search className="h-[18px] w-[18px]" />
             </Button>

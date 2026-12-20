@@ -64,11 +64,11 @@ export default function FoodCardFooter({
   return (
     <div
       className={cn(
-        "flex items-center justify-between gap-3 text-xs text-zinc-400 sm:text-[13px]",
+        "flex items-center justify-between gap-3 text-xs text-zinc-500 sm:text-[13px]",
         className
       )}
     >
-      <span className="min-w-0 truncate text-zinc-500">{writerName}</span>
+      <span className="min-w-0 truncate">{writerName}</span>
       <ReactionCount
         kind="like"
         count={likeCount}

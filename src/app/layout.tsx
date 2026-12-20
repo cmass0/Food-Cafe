@@ -1,13 +1,11 @@
 import Navbar from "@/components/navbar/nav-bar";
-import { Inter } from "next/font/google";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { getServerSupabase } from "@/lib/supabase/server";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site-config";
+import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 import "./globals.css";
 import Providers from "./providers";
-
-const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: SITE_URL,
@@ -40,7 +38,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
 
   return (
     <html lang="ko">
-      <body className={`${inter.className} bg-background text-foreground min-h-screen antialiased`}>
+      <body className="bg-background text-foreground min-h-screen antialiased">
         <Providers initialSession={session}>
           <Navbar />
           {children}

@@ -40,11 +40,11 @@ export default function PostDetail({ post }: { post: Post }) {
           <Link href="/" className="rounded-sm p-0.5 hover:text-[#34783f]" aria-label="홈">
             <Home className="h-4 w-4" />
           </Link>
-          <ChevronRight className="h-3.5 w-3.5 text-zinc-400" />
+          <ChevronRight className="h-3.5 w-3.5 text-zinc-500" />
           <Link href="/posts" className="hover:text-[#34783f]">
             커뮤니티
           </Link>
-          <ChevronRight className="h-3.5 w-3.5 text-zinc-400" />
+          <ChevronRight className="h-3.5 w-3.5 text-zinc-500" />
           <span className="font-semibold text-zinc-800">{boardLabel}</span>
         </nav>
 
@@ -58,7 +58,7 @@ export default function PostDetail({ post }: { post: Post }) {
         <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-zinc-500">
           <div className="inline-flex items-center gap-2">
             <Avatar className="h-7 w-7">
-              <AvatarFallback className="bg-emerald-100 text-[11px] font-bold text-[#16883d]">
+              <AvatarFallback className="bg-emerald-100 text-xs font-bold text-[#16883d]">
                 {initials(post.writerName)}
               </AvatarFallback>
             </Avatar>

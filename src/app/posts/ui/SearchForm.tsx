@@ -99,7 +99,7 @@ export default function SearchForm<TField extends string>({
             value={searchText}
             placeholder={placeholder}
             className={cn(
-              "h-full w-full border-0 bg-transparent px-0 text-sm shadow-none outline-none placeholder:text-zinc-400 focus-visible:ring-0",
+              "h-full w-full border-0 bg-transparent px-0 text-sm shadow-none outline-none placeholder:text-zinc-500 focus-visible:ring-0",
               inputClassName
             )}
             onChange={(e) => setSearchText(e.target.value)}
@@ -108,7 +108,7 @@ export default function SearchForm<TField extends string>({
             type="submit"
             variant="ghost"
             size="icon"
-            className={cn("h-full w-11 shrink-0 rounded-none text-gray-500", submitClassName)}
+            className={cn("h-full w-11 shrink-0 rounded-none text-zinc-500", submitClassName)}
             aria-label="검색"
           >
             <Search className="h-4 w-4" />
