@@ -34,7 +34,7 @@ export default function RecipeIngredientsPanel({ ingredients }: Props) {
   }
 
   return (
-    <ul className="grid overflow-hidden rounded-lg border border-zinc-200 bg-white md:grid-cols-2 md:gap-x-8 md:px-4">
+    <ul className="grid grid-cols-1 overflow-hidden rounded-lg border border-zinc-200 bg-white md:grid-cols-2 md:gap-x-8 md:px-4">
       {items.map((item, index) => {
         const ingredientName = item.name?.trim() ?? "";
         const hasName = ingredientName.length > 0;
@@ -48,18 +48,18 @@ export default function RecipeIngredientsPanel({ ingredients }: Props) {
           >
             <label
               htmlFor={checkboxId}
-              className="flex min-h-12 min-w-0 flex-1 cursor-pointer items-center gap-3 py-2"
+              className="grid min-h-12 min-w-0 flex-1 cursor-pointer grid-cols-[auto_minmax(0,1fr)] items-center gap-x-3 py-2"
             >
               <input
                 id={checkboxId}
                 type="checkbox"
-                className="peer size-5 shrink-0 cursor-pointer rounded accent-primary"
+                className="peer row-span-2 size-5 shrink-0 cursor-pointer rounded accent-primary"
               />
-              <span className="min-w-0 flex-1 truncate font-semibold text-zinc-900 peer-checked:text-zinc-500 peer-checked:line-through">
+              <span className="wrap-anywhere font-semibold text-zinc-900 peer-checked:text-zinc-500 peer-checked:line-through">
                 {ingredientName || "재료"}
               </span>
               {qty ? (
-                <span className="shrink-0 text-sm tabular-nums text-zinc-600 peer-checked:text-zinc-500">
+                <span className="col-start-2 wrap-anywhere text-sm tabular-nums text-zinc-600 peer-checked:text-zinc-500">
                   {qty}
                 </span>
               ) : null}
