@@ -114,7 +114,7 @@ export default async function PostsPage(props: PostsPageProps) {
         <section>
           <div>
             <div className="flex items-center gap-3">
-              <span className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-[#dff3df] text-[#15933d] shadow-sm">
+              <span className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-[#dff3df] text-primary shadow-sm">
                 <MessageCircle className="h-6 w-6 fill-[#66c477] text-white" />
               </span>
               <h1 className="text-4xl font-black tracking-tight text-zinc-950">커뮤니티</h1>
@@ -192,7 +192,7 @@ export default async function PostsPage(props: PostsPageProps) {
                 </h2>
                 <Link
                   href="/posts"
-                  className="text-xs font-medium text-zinc-500 hover:text-[#16883d]"
+                  className="text-xs font-medium text-zinc-500 hover:text-primary"
                 >
                   더보기 ›
                 </Link>
@@ -208,13 +208,13 @@ export default async function PostsPage(props: PostsPageProps) {
                   {popularPostListResult.data.length > 0 ? (
                     popularPostListResult.data.map((post, index) => (
                       <li key={post.id} className="flex items-center gap-2">
-                        <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-emerald-100 text-xs font-bold text-[#16883d]">
+                        <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-emerald-100 text-xs font-bold text-primary">
                           {index + 1}
                         </span>
                         <Link
                           href={`/posts/${post.id}`}
                           prefetch={false}
-                          className="min-w-0 flex-1 truncate text-sm font-medium text-zinc-700 hover:text-[#16883d]"
+                          className="min-w-0 flex-1 truncate text-sm font-medium text-zinc-700 hover:text-primary"
                         >
                           {post.title}
                         </Link>

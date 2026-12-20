@@ -12,7 +12,7 @@ export function RecommendResultCard({ item }: RecommendResultCardProps) {
       href={href}
       className="block rounded-xl border border-zinc-200 bg-white p-4 transition hover:border-[#438e4d] hover:shadow-sm"
     >
-      <Badge variant="outline" className="mb-2 border-emerald-200 text-[#34783f]">
+      <Badge variant="outline" className="mb-2 border-emerald-200 text-primary">
         {label}
       </Badge>
       <h3 className="font-bold text-zinc-950">{item.title}</h3>

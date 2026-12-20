@@ -175,7 +175,7 @@ export default function PostList({
                   className={cn(
                     "h-[58px] border-b border-zinc-100 transition last:border-b-0",
                     isActivePost
-                      ? "border-l-4 border-l-[#15933d] bg-emerald-50/70 hover:bg-emerald-50/70"
+                      ? "border-l-4 border-l-primary bg-emerald-50/70 hover:bg-emerald-50/70"
                       : isCommunityList
                         ? "hover:bg-zinc-50"
                         : "hover:bg-emerald-50/40"
@@ -205,7 +205,7 @@ export default function PostList({
                         href={buildPostHref(post.id, detailListContext)}
                         prefetch={false}
                         aria-current={isActivePost ? "page" : undefined}
-                        className="line-clamp-1 min-w-0 font-bold text-zinc-950 transition hover:text-[#16883d]"
+                        className="line-clamp-1 min-w-0 font-bold text-zinc-950 transition hover:text-primary"
                       >
                         {post.title}
                       </Link>

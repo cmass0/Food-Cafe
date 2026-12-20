@@ -49,7 +49,7 @@ export function ComboImageUploadField({ form }: ImageUploadFieldProps) {
         render={({ field }) => (
           <FormItem>
             <FormLabel className="sr-only">대표 사진</FormLabel>
-            <label className="relative flex aspect-[16/9] w-full max-w-xl cursor-pointer items-center justify-center overflow-hidden rounded-xl border-2 border-dashed border-border text-muted-foreground transition-colors focus-within:ring-3 focus-within:ring-green-500/30 hover:border-green-400 hover:bg-green-50/50 hover:text-green-700 dark:hover:bg-green-950/30 dark:hover:text-green-400">
+            <label className="relative flex aspect-[16/9] w-full max-w-xl cursor-pointer items-center justify-center overflow-hidden rounded-xl border-2 border-dashed border-border text-muted-foreground transition-colors focus-within:ring-3 focus-within:ring-primary/30 hover:border-green-400 hover:bg-green-50/50 hover:text-primary dark:hover:bg-green-950/30 dark:hover:text-green-400">
               {imagePreview ? (
                 <>
                   <img

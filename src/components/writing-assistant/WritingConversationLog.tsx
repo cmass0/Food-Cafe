@@ -11,7 +11,7 @@ export function WritingConversationLog({ session }: WritingConversationLogProps)
           aria-label="현재 초안 구성"
           className="rounded-xl border border-dashed border-green-200 bg-green-50/40 p-4 dark:border-green-900 dark:bg-green-950/20"
         >
-          <p className="flex items-center gap-1.5 text-xs font-medium text-green-700 dark:text-green-400">
+          <p className="flex items-center gap-1.5 text-xs font-medium text-primary dark:text-green-400">
             <FileText className="size-3.5" aria-hidden="true" />
             지금까지 정리된 구성
           </p>
@@ -50,12 +50,12 @@ export function WritingConversationLog({ session }: WritingConversationLogProps)
           {turns.map((turn, index) => (
             <li key={index}>
               <p className="text-xs leading-5 text-muted-foreground">
-                <span className="mr-1 font-semibold text-green-700 dark:text-green-400">
+                <span className="mr-1 font-semibold text-primary dark:text-green-400">
                   Q{index + 1}.
                 </span>
                 {turn.question}
               </p>
-              <p className="mt-1.5 whitespace-pre-wrap break-words rounded-xl bg-green-600/10 px-3 py-2">
+              <p className="mt-1.5 whitespace-pre-wrap break-words rounded-xl bg-primary/10 px-3 py-2">
                 {turn.answer}
               </p>
             </li>

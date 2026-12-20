@@ -63,7 +63,7 @@ export function WritingAssistantPanel({
   return (
     <div className="flex h-full min-h-0 flex-1 flex-col bg-card text-card-foreground">
       <header className="flex shrink-0 items-center gap-3 border-b border-border px-5 py-4 pr-16 xl:pr-5">
-        <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-green-600 text-white shadow-sm">
+        <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-primary text-white shadow-sm">
           <Sparkles className="size-[18px]" aria-hidden="true" />
         </span>
         <div className="min-w-0 flex-1">
@@ -117,7 +117,7 @@ export function WritingAssistantPanel({
               <section aria-label="현재 질문">
                 <div className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-2.5">
-                    <span className="text-xs font-semibold tabular-nums text-green-700 dark:text-green-400">
+                    <span className="text-xs font-semibold tabular-nums text-primary dark:text-green-400">
                       질문 {answerCount + 1}
                       <span className="font-normal text-muted-foreground">
                         {" "}
@@ -131,7 +131,7 @@ export function WritingAssistantPanel({
                           className={cn(
                             "h-1.5 w-3.5 rounded-full",
                             index < answerCount
-                              ? "bg-green-600"
+                              ? "bg-primary"
                               : index === answerCount
                                 ? "bg-green-300 dark:bg-green-800"
                                 : "bg-muted"
@@ -174,13 +174,13 @@ export function WritingAssistantPanel({
                           variant="outline"
                           aria-pressed={selected}
                           onClick={() => onInputChange(option)}
-                          className="h-auto min-h-11 justify-start gap-3 whitespace-normal rounded-xl px-3.5 py-2.5 text-left font-normal hover:border-green-300 hover:bg-green-50/50 aria-pressed:border-green-600 aria-pressed:bg-green-50 aria-pressed:text-green-900 dark:hover:border-green-800 dark:hover:bg-green-950/30 dark:aria-pressed:bg-green-950/40 dark:aria-pressed:text-green-200"
+                          className="h-auto min-h-11 justify-start gap-3 whitespace-normal rounded-xl px-3.5 py-2.5 text-left font-normal hover:border-green-300 hover:bg-green-50/50 aria-pressed:border-primary aria-pressed:bg-green-50 aria-pressed:text-green-900 dark:hover:border-green-800 dark:hover:bg-green-950/30 dark:aria-pressed:bg-green-950/40 dark:aria-pressed:text-green-200"
                         >
                           <span
                             className={cn(
                               "flex size-4 shrink-0 items-center justify-center rounded-full border",
                               selected
-                                ? "border-green-600 bg-green-600 text-white"
+                                ? "border-primary bg-primary text-white"
                                 : "border-muted-foreground/40"
                             )}
                             aria-hidden="true"
@@ -201,7 +201,7 @@ export function WritingAssistantPanel({
               <section aria-label="초안 미리보기" className="space-y-6">
                 <div className="flex items-start gap-3 rounded-xl bg-green-50 p-4 ring-1 ring-green-100 dark:bg-green-950/30 dark:ring-green-900">
                   <CircleCheck
-                    className="mt-0.5 size-5 shrink-0 text-green-600 dark:text-green-400"
+                    className="mt-0.5 size-5 shrink-0 text-primary dark:text-green-400"
                     aria-hidden="true"
                   />
                   <div className="min-w-0">
@@ -229,7 +229,7 @@ export function WritingAssistantPanel({
       <footer className="shrink-0 space-y-3 border-t border-border bg-card px-5 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
         {pending ? (
           <p role="status" className="flex items-center gap-2 text-xs text-muted-foreground">
-            <LoaderCircle className="size-3.5 animate-spin text-green-600" aria-hidden="true" />
+            <LoaderCircle className="size-3.5 animate-spin text-primary" aria-hidden="true" />
             AI가 내용을 정리하고 있어요…
           </p>
         ) : null}
@@ -312,7 +312,7 @@ export function WritingAssistantPanel({
             <label htmlFor={inputId} className="sr-only">
               {started ? "도우미에게 답변" : `${preview.label} 아이디어 메모`}
             </label>
-            <div className="rounded-2xl border border-input bg-background shadow-xs transition-colors focus-within:border-green-500 focus-within:ring-3 focus-within:ring-green-500/15">
+            <div className="rounded-2xl border border-input bg-background shadow-xs transition-colors focus-within:border-primary focus-within:ring-3 focus-within:ring-primary/15">
               <Textarea
                 id={inputId}
                 value={input}
@@ -346,7 +346,7 @@ export function WritingAssistantPanel({
               type="button"
               variant="outline"
               size="sm"
-              className="h-9 w-full gap-1.5 rounded-xl border-green-200 bg-green-50/60 text-xs font-semibold text-green-700 hover:bg-green-100 hover:text-green-800 dark:border-green-900 dark:bg-green-950/30 dark:text-green-400 dark:hover:bg-green-950/60"
+              className="h-9 w-full gap-1.5 rounded-xl border-green-200 bg-green-50/60 text-xs font-semibold text-primary hover:bg-green-100 hover:text-green-800 dark:border-green-900 dark:bg-green-950/30 dark:text-green-400 dark:hover:bg-green-950/60"
               onClick={() => {
                 if (started) onAnswer("AI에게 맡겼어요.");
                 else onStart();

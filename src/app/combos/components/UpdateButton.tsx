@@ -16,8 +16,8 @@ export default function ComboUpdateButton({ id }: { id: string }) {
       oncomfirm={() => {
         editRouteHandler();
       }}
-      triggerClassName="bg-green-500 text-white hover:bg-green-600"
-      comfirmClassName="bg-green-500 text-white hover:bg-green-600"
+      triggerClassName="bg-primary text-white hover:bg-primary-hover"
+      comfirmClassName="bg-primary text-white hover:bg-primary-hover"
     />
   );
 }

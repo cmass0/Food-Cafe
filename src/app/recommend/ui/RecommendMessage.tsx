@@ -17,7 +17,7 @@ export function RecommendMessage({ message, isStreaming = false }: RecommendMess
   return (
     <article className={cn("flex w-full gap-3", isAssistant ? "justify-start" : "justify-end")}>
       {isAssistant ? (
-        <div className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-zinc-200 bg-white text-[#34783f]">
+        <div className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-zinc-200 bg-white text-primary">
           <ChefHat className="h-5 w-5" />
         </div>
       ) : null}

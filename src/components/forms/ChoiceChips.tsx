@@ -38,9 +38,9 @@ export function ChoiceChips({
             onBlur={onChipBlur}
             onClick={() => onValueChange(selected && allowDeselect ? "" : option)}
             className={cn(
-              "h-9 rounded-full border px-3.5 text-sm transition-colors outline-none focus-visible:ring-3 focus-visible:ring-green-500/30 disabled:pointer-events-none disabled:opacity-50",
+              "h-9 rounded-full border px-3.5 text-sm transition-colors outline-none focus-visible:ring-3 focus-visible:ring-primary/30 disabled:pointer-events-none disabled:opacity-50",
               selected
-                ? "border-green-600 bg-green-600 font-medium text-white"
+                ? "border-primary bg-primary font-medium text-white"
                 : "border-border bg-background hover:border-green-300 hover:bg-green-50 dark:hover:border-green-800 dark:hover:bg-green-950/30"
             )}
           >
